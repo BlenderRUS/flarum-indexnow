@@ -1,5 +1,6 @@
 blenderrus-indexnow:
   admin:
+    description: 'IndexNow for Flarum: tells Bing, Yandex and other search engines about new, changed and removed discussions.'
     settings:
       intro: >
         IndexNow tells search engines right away that a discussion appeared, changed or was removed, instead of

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3 - 2026-12-22
+
+- The description below the IndexNow title in the admin panel can now be translated using
+  `blenderrus-indexnow.admin.description` (#1). English and Russian translations are included.
+
 ## 1.0.2 - 2026-09-28
 
 - The author's full name in `composer.json`, the license and the file headers.
